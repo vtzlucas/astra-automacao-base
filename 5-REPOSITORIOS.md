@@ -5,12 +5,13 @@ Conferido em 21/12/2026 pela API do GitHub e pelos repositórios locais do Mac. 
 ## O que o João consegue abrir hoje
 - Repositórios do Lucas (`vtzlucas/*`): **nenhum**. Consultei os colaboradores de `astra-trabalho`, `astra-base`, `astralabs-empresa`, `lya-astra-privado` e `astra-assistente`: só o próprio Lucas (admin).
 - Repositórios do João (`jaokzz/*`): o Lucas é colaborador com escrita em `astra-app`, `astra-website`, `astra-processo-video` e `petview-saas`.
-- Resultado: o João **não consegue puxar** nada do que está aqui. Como resolver: `7-INDEFINIDO.md`, item 1.
+- Por isso esta pasta tem **repositório próprio**, `vtzlucas/astra-automacao-base` (privado), com o João (`jaokzz`) convidado com escrita em 21/12/2026. Os outros repositórios `vtzlucas/*` continuam sem ele (`7-INDEFINIDO.md`, item 1).
 
 ## Repositórios do Lucas que importam para a automação
 | Repositório | Ramo | Pasta no Mac | Para quê |
 |---|---|---|---|
 | `vtzlucas/astra-base` | `main` | `~/Desktop/My Projects/Astra Base` | Fábrica da Astra: regras, memória, skills, pacotes (site, vídeo, automação). **Esta pasta mora aqui** |
+| `vtzlucas/astra-automacao-base` | `main` | clone sob demanda | **Cópia desta pasta para o João** (README + 8 guias). Mudou aqui? Repita na `astra-base` (`pacotes/automacao/automacao-base/`) |
 | `vtzlucas/astra-trabalho` | `deposito` (docs e trabalho), `bia-sim` (código da Bia), `h2-f2b` (reprovado, só registro), `video-projetos` (padrão do GitHub) | `~/AstraTrabalho` (ramo `deposito`) e `~/.astra/worktrees/bia-sim` (ramo `bia-sim`) | Trabalho em andamento: Bia, posts diários, ensaios, vídeo, clientes. Texto no git; mídia em release |
 | `vtzlucas/astra-assistente` | `main` | `~/Desktop/My Projects/astra-assistente` | A Lya: código, persona, ponte de ligação, scripts de operação |
 | `vtzlucas/lya-astra-privado` | – | – | Foto da Lya de 08/12. Não é a fonte da verdade |

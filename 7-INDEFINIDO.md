@@ -3,7 +3,7 @@
 Conferido em 21/12/2026. Itens de decisão do Lucas ficam fora do que foi construído até ele responder (regra de `CLAUDE.md`: «indefinido» não entra na primeira versão).
 
 ## Para o Lucas decidir
-1. **O João não consegue puxar nada.** Os repositórios `vtzlucas/*` não têm o João como colaborador. Opções: (a) convidar `jaokzz` como colaborador, só leitura, em `astra-base` e `astra-trabalho`; (b) copiar esta pasta para um repositório que ele já alcança (por exemplo `jaokzz/astra-processo-video`). Recomendação: (a), porque a pasta aponta para o código real. Cuidado: `astra-base` guarda memória e pastas de clientes; deixe o Lucas escolher o que o João enxerga. É ato do Lucas (muda quem acessa os repositórios).
+1. **Acesso do João ao código.** Resolvido em parte em 21/12 (ordem do Lucas): esta pasta ganhou repositório próprio, `vtzlucas/astra-automacao-base` (privado), e o perfil `jaokzz` foi convidado com permissão de escrita; o link foi para ele pela Lya (entregue). **Falta o João aceitar o convite do GitHub.** Os repositórios `astra-base` e `astra-trabalho` continuam sem o João: dar leitura é decisão do Lucas.
 2. **Acesso do João ao servidor.** Há 3 chaves SSH autorizadas para `root` (`piazito-vps` ×2, `claude-mac-hostinger`); não se sabe se uma é do João. Para ele entrar, o Lucas acrescenta a chave pública dele ou cria um usuário próprio.
 3. **Titulares que ninguém registrou** (preencher em `2-CONTAS.md`): Uazapi, projeto Google da conta de serviço, Anthropic (chave da Bia), OpenAI, ElevenLabs, Zernio, Higgsfield, Vercel, Cloudflare, registro do domínio, e-mail da Hostinger, conta do token do Claude da Lya.
 4. **De onde vem a cobrança do modelo da Bia** (Anthropic e OpenAI): não está registrado em arquivo.
